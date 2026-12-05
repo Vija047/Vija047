@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-banner.svg" width="100%" alt="Vijay Kumar Rathod — AI Full-Stack Developer banner"/>
-
-<img src="assets/hero-workspace.png" width="72%" alt="Developer workspace illustration with code and product screens"/>
+<img src="assets/hero-banner.png" width="100%" alt="Vijay Kumar Rathod sketch-style GitHub profile banner"/>
 
 <br/>
 
@@ -33,7 +31,7 @@
 
 ## About Me
 
-<img align="right" width="160" src="assets/portrait.png" alt="Portrait of Vijay Kumar Rathod"/>
+<img align="right" width="180" src="assets/portrait.png" alt="Portrait of Vijay Kumar Rathod"/>
 
 Hi, I'm **Vijay Kumar Rathod** — a B.Tech CSE-AIML student at **Dayananda Sagar University**, Bengaluru.
 
