@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="120" viewBox="0 0 1280 120" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#12315A"/>
+      <stop offset="100%" stop-color="#1677FF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wave)" d="M0,60 C160,100 320,10 480,50 C640,90 800,20 960,55 C1120,90 1200,40 1280,60 L1280,120 L0,120 Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,60 C160,100 320,10 480,50 C640,90 800,20 960,55 C1120,90 1200,40 1280,60 L1280,120 L0,120 Z;
+              M0,55 C160,20 320,90 480,45 C640,10 800,85 960,50 C1120,20 1200,80 1280,55 L1280,120 L0,120 Z;
+              M0,60 C160,100 320,10 480,50 C640,90 800,20 960,55 C1120,90 1200,40 1280,60 L1280,120 L0,120 Z"/>
+  </path>
+  <text x="640" y="100" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" opacity="0.9">Build. Learn. Ship. Improve. Repeat.</text>
+</svg>
